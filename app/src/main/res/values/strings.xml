@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocusSlot SSBM</string>
+    <string name="accessibility_service_description">নির্বাচিত অ্যাপগুলোর জন্য কাস্টম টাইম-স্লট ও রুটিন কন্ট্রোল চালু রাখতে সাহায্য করে।</string>
+</resources>
